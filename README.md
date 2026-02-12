@@ -20,4 +20,4 @@ Explore the following dashboards below. Each dashboard has its own dedicated REA
 🎨 **Dashboard UX & Data Storytelling**: Intuitive layouts for actionable insights
 
 ⚡**Performance Optimization**: Fast, responsive dashboards
-[**View Full Project 1 Details (README)**](/Project_shoe_sales/README.md)
+[**View Full Shoe Sales Project Details (README)**](/Project_shoe_sales/README.md)
